@@ -1,0 +1,15 @@
+{
+  "name": "Dorfgeflüster Gimritz",
+  "short_name": "Dorfgeflüster",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f3",
+  "theme_color": "#087d35",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
